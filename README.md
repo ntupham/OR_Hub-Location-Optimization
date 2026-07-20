@@ -27,7 +27,7 @@ This repository implements and compares two main optimization approaches:
 
 ## 🛠️ Tech Stack
 *   **Language:** Python
-*   **Environment:** Google Colab=
+*   **Environment:** Google Colab
 *   **Libraries:** `pandas`, `numpy`, `networkx` (for Prüfer sequence conversions and graph drawing)
 
 ---
