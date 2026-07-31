@@ -48,8 +48,8 @@ This repository implements and compares two main optimization approaches:
 
 ---
 
-## 👥 Authors
-**MSc. IT — IMT Atlantique — Batch 2025-2027**
+## 👥 Authors:
 *   CHIANG Hsiang-Ling
 *   PHAM Ngoc Thu Uyen
 *   SIVAPRASAD Agalya
+**MSc. IT — IMT Atlantique — Batch 2025-2027**
