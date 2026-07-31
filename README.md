@@ -49,7 +49,7 @@ This repository implements and compares two main optimization approaches:
 ---
 
 ## 👥 Authors
-*   **Group C — Batch 2025-2027 — MSc. IT — IMT Atlantique**
+**MSc. IT — IMT Atlantique — Batch 2025-2027**
 *   CHIANG Hsiang-Ling
 *   PHAM Ngoc Thu Uyen
 *   SIVAPRASAD Agalya
